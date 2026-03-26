@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Authentication</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-dark custom-bg d-flex justify-content-center align-items-center vh-100">
+
+    <div class="container d-flex justify-content-center">
+        <div class="card custom-card p-4 p-md-5 w-100" style="max-width: 450px;">
+            
+            <div id="loginSection">
+                <div class="text-center mb-4">
+                    <h2 class="fw-bold text-light">Welcome Back</h2>
+                    <p class="text-light opacity-75">Sign in to continue</p>
+                </div>
+
+                <form id="loginForm">
+                    <div class="mb-3">
+                        <label class="form-label text-light opacity-75">Email Address</label>
+                        <input type="email" class="form-control custom-input" placeholder="name@example.com" required>
+                    </div>
+                    
+                    <div class="mb-4 position-relative">
+                        <div class="d-flex justify-content-between">
+                            <label class="form-label text-light opacity-75">Password</label>
+                            <a href="#" class="text-primary text-decoration-none small">Forgot password?</a>
+                        </div>
+                        <div class="input-group">
+                            <input type="password" id="loginPassword" class="form-control custom-input border-end-0" placeholder="••••••••" required>
+                            <span class="input-group-text custom-input-group border-start-0 cursor-pointer toggle-password" data-target="loginPassword">
+                                <i class="bi bi-eye text-light opacity-50"></i>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="mb-4 form-check">
+                        <input type="checkbox" class="form-check-input custom-checkbox" id="rememberMe">
+                        <label class="form-check-label text-light opacity-75 small" for="rememberMe">Remember me</label>
+                    </div>
+
+                    <button type="submit" class="btn custom-btn-primary w-100 py-2 fw-bold mb-3">Login</button>
+                    
+                    <p class="text-center text-light opacity-75 small mb-0">
+                        Don't have an account? <a href="#" id="showRegisterBtn" class="text-primary fw-bold text-decoration-none">Register here</a>
+                    </p>
+                </form>
+            </div>
+
+            <div id="registerSection" class="d-none">
+                <div class="text-center mb-4">
+                    <h2 class="fw-bold text-light">Create Account</h2>
+                    <p class="text-light opacity-75">Join us today</p>
+                </div>
+
+                <form id="registerForm">
+                    <div class="mb-3">
+                        <label class="form-label text-light opacity-75">Full Name</label>
+                        <input type="text" class="form-control custom-input" placeholder="Juan Dela Cruz" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label text-light opacity-75">Email Address</label>
+                        <input type="email" class="form-control custom-input" placeholder="name@example.com" required>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label text-light opacity-75">Password</label>
+                        <div class="input-group">
+                            <input type="password" id="regPassword" class="form-control custom-input border-end-0" placeholder="••••••••" required minlength="8">
+                            <span class="input-group-text custom-input-group border-start-0 cursor-pointer toggle-password" data-target="regPassword">
+                                <i class="bi bi-eye text-light opacity-50"></i>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label text-light opacity-75">Confirm Password</label>
+                        <div class="input-group">
+                            <input type="password" id="regConfirmPassword" class="form-control custom-input border-end-0" placeholder="••••••••" required minlength="8">
+                            <span class="input-group-text custom-input-group border-start-0 cursor-pointer toggle-password" data-target="regConfirmPassword">
+                                <i class="bi bi-eye text-light opacity-50"></i>
+                            </span>
+                        </div>
+                        <div id="passwordError" class="text-danger small mt-1 d-none">Passwords do not match.</div>
+                    </div>
+
+                    <button type="submit" class="btn custom-btn-primary w-100 py-2 fw-bold mb-3">Create Account</button>
+                    
+                    <p class="text-center text-light opacity-75 small mb-0">
+                        Already have an account? <a href="#" id="showLoginBtn" class="text-primary fw-bold text-decoration-none">Login here</a>
+                    </p>
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
